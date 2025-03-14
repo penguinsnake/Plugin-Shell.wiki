@@ -8,7 +8,7 @@
 
 New to Plugin Shell? Here's how to get started:
 
-- **[For Users](https://github.com/your-repo/PluginShell/wiki/For-Users)**: Learn how to download, install, and use Plugin Shell.
+- **[For Users](https://github.com/penguinsnake/Plugin-Shell/wiki/For-Users)**: Learn how to download, install, and use Plugin Shell.
 - **[For Developers](https://github.com/your-repo/PluginShell/wiki/For-Developers)**: Create and share your own plugins with the community.
 
 ---
