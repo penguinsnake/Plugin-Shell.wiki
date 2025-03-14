@@ -9,7 +9,7 @@
 New to Plugin Shell? Here's how to get started:
 
 - **[For Users](https://github.com/penguinsnake/Plugin-Shell/wiki/For-Users)**: Learn how to download, install, and use Plugin Shell.
-- **[For Developers](https://github.com/your-repo/PluginShell/wiki/For-Developers)**: Create and share your own plugins with the community.
+- **[For Developers](https://github.com/penguinsnake/Plugin-Shell/wiki/For%E2%80%90Developers)**: Create and share your own plugins with the community.
 
 ---
 
@@ -31,9 +31,7 @@ New to Plugin Shell? Here's how to get started:
 
 Explore the Plugin Shell Wiki for detailed guides and resources:
 
-- **[Installation Guide](https://github.com/your-repo/PluginShell/wiki/Installation-Guide)**: Step-by-step instructions for setting up Plugin Shell.
-- **[Plugin Development Guide](https://github.com/your-repo/PluginShell/wiki/Plugin-Development-Guide)**: Learn how to create, test, and share plugins.
-- **[Plugin Management](https://github.com/your-repo/PluginShell/wiki/Plugin-Management)**: How to install, enable, disable, and configure plugins.
+- **[Plugin Development Guide](https://github.com/your-repo/PluginShell/wiki/Advanced-Plugin-Development-Guide)**: Learn how to create, test, and share plugins that are more advanced.
 - **[Global Plugin List](https://github.com/Faked2378/global-plugin-list)**: Browse and contribute to the official list of plugins.
 
 ---
@@ -41,11 +39,11 @@ Explore the Plugin Shell Wiki for detailed guides and resources:
 ## Contributing
 
 We welcome contributions from the community! Here's how you can help:
-- **Core Improvements**: Submit pull requests to the [main repository](https://github.com/your-repo/PluginShell).
+- **Core Improvements**: Submit pull requests to the [main repository](https://github.com/penguinsnake/Plugin-Shell).
 - **Plugins**: Add your plugins to the [Global Plugin List](https://github.com/Faked2378/global-plugin-list).
-- **Bug Reports**: Open an issue on the [GitHub Issues Page](https://github.com/your-repo/PluginShell/issues).
+- **Bug Reports**: Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues).
 
-Before contributing, please read our **[Contribution Guidelines](https://github.com/your-repo/PluginShell/wiki/Contribution-Guidelines)**.
+Before contributing, please read our **[Contribution Guidelines](https://github.com/penguinsnake/Plugin-Shell/wiki/Contribution-Guidelines)**.
 
 ---
 
