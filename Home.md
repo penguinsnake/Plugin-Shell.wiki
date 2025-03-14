@@ -31,7 +31,7 @@ New to Plugin Shell? Here's how to get started:
 
 Explore the Plugin Shell Wiki for detailed guides and resources:
 
-- **[Plugin Development Guide](https://github.com/your-repo/PluginShell/wiki/Advanced-Plugin-Development-Guide)**: Learn how to create, test, and share plugins that are more advanced.
+- **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/)**: Learn how to create, test, and share plugins that are more advanced.
 - **[Global Plugin List](https://github.com/Faked2378/global-plugin-list)**: Browse and contribute to the official list of plugins.
 
 ---
@@ -53,16 +53,16 @@ Before contributing, please read our **[Contribution Guidelines](https://github.
 Plugin Shell is a simple application that allows you to extend its functionality through plugins. By itself, it does nothing—but with plugins, it can do anything!
 
 ### How do I create a plugin?
-Check out the **[Plugin Development Guide](https://github.com/your-repo/PluginShell/wiki/Plugin-Development-Guide)**.
+Check out the **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/wiki/Advanced%E2%80%90Plugin%E2%80%90Development%E2%80%90Guide)**.
 
 ### Can I suggest a feature or report a bug?
-Yes! Open an issue on the [GitHub Issues Page](https://github.com/your-repo/PluginShell/issues).
+Yes! Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues).
 
 ---
 
 ## License
 
-This project is licensed under the **MIT License**. See the [LICENSE](https://github.com/your-repo/PluginShell/blob/main/LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [LICENSE](https://github.com/penguinsnake/Plugin-Shell/blob/main/LICENSE) file for details.
 
 ---
 
