@@ -9,7 +9,7 @@
 New to Plugin Shell? Here's how to get started:
 
 - **[For Users](https://github.com/penguinsnake/Plugin-Shell/wiki/For-Users)**: Learn how to download, install, and use Plugin Shell.
-- **[For Developers](https://github.com/penguinsnake/Plugin-Shell/wiki/For%E2%80%90Developers)**: Create and share your own plugins with the community.
+- **[For Developers](https://github.com/penguinsnake/Plugin-Shell/wiki/For-Developers)**: Create and share your own plugins with the community.
 
 ---
 
@@ -53,7 +53,7 @@ Before contributing, please read our **[Contribution Guidelines](https://github.
 Plugin Shell is a simple application that allows you to extend its functionality through plugins. By itself, it does nothing—but with plugins, it can do anything!
 
 ### How do I create a plugin?
-Check out the **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/wiki/Advanced%E2%80%90Plugin%E2%80%90Development%E2%80%90Guide)**.
+Check out the **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/wiki/Advanced-Plugin-Development-Guide)**.
 
 ### Can I suggest a feature or report a bug?
 Yes! Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues).
