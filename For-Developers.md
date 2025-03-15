@@ -84,7 +84,7 @@ Welcome to the **Plugin Shell Developer Guide**! This guide will walk you throug
 ## Sharing Your Plugin
 
 ### Step 1: Add Your Plugin to the Global Plugin List
-1. Fork the [Global Plugin List](https://github.com/Faked2378/global-plugin-list) repository.
+1. Fork the [Global Plugin List](https://github.com/programming-artist-py/global-plugin-list) repository.
 2. Add your plugin's metadata to the `plugin-list.json` file:
    ```json
    {
@@ -131,5 +131,5 @@ Welcome to the **Plugin Shell Developer Guide**! This guide will walk you throug
 ## Need Help?
 
 If you have any questions or run into issues, feel free to:
-- Open an issue on the [GitHub Issues Page](https://github.com/your-repo/PluginShell/issues).
+- Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/PluginShell/issues).
 - Ask the community for help.
