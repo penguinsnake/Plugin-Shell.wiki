@@ -41,7 +41,7 @@ Explore the Plugin Shell Wiki for detailed guides and resources:
 We welcome contributions from the community! Here's how you can help:
 - **Core Improvements**: Submit pull requests to the [main repository](https://github.com/penguinsnake/Plugin-Shell).
 - **Plugins**: Add your plugins to the [Global Plugin List](https://github.com/programming-artist-py/global-plugin-list).
-- **Bug Reports**: Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues).
+- **Bug Reports**: Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues/).
 
 Before contributing, please read our **[Contribution Guidelines](https://github.com/penguinsnake/Plugin-Shell/wiki/Contribution-Guidelines)**.
 
