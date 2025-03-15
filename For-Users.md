@@ -19,7 +19,7 @@ Welcome to the **Plugin Shell User Guide**! This guide will walk you through eve
 ## Installation
 
 ### Step 1: Download Plugin Shell
-1. Visit the [Releases Page](https://github.com/your-repo/PluginShell/releases).
+1. Visit the [Releases Page](https://github.com/penguinsnake/PluginShell/releases).
 2. Download the latest release for your operating system (Windows, macOS, or Linux).
 
 ### Step 2: Extract the Files
@@ -96,12 +96,12 @@ Plugin Shell supports two ways to install plugins:
 - Manually installed plugins must be updated by replacing the plugin file.
 
 ### Where can I find more plugins?
-- Visit the [Global Plugin List](https://github.com/Faked2378/global-plugin-list) for a curated list of plugins.
+- Visit the [Global Plugin List](https://github.com/programming-artist-py/global-plugin-list) for a curated list of plugins.
 
 ---
 
 ## Need Help?
 
 If you have any questions or run into issues, feel free to:
-- Open an issue on the [GitHub Issues Page](https://github.com/your-repo/PluginShell/issues).
+- Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/PluginShell/issues).
 - Ask the community for help.
