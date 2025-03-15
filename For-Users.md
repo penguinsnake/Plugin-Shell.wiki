@@ -19,7 +19,7 @@ Welcome to the **Plugin Shell User Guide**! This guide will walk you through eve
 ## Installation
 
 ### Step 1: Download Plugin Shell
-1. Visit the [Releases Page](https://github.com/penguinsnake/PluginShell/releases).
+1. Visit the [Releases Page](https://github.com/penguinsnake/Plugin-Shell/releases/).
 2. Download the latest release for your operating system (Windows, macOS, or Linux).
 
 ### Step 2: Extract the Files
