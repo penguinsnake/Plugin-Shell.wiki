@@ -94,8 +94,7 @@ Welcome to the **Plugin Shell Developer Guide**! This guide will walk you throug
        "download_url": "https://raw.githubusercontent.com/your-repo/your-plugin-repo/main/my_plugin.py"
    }
    ```
-3. Make sure the repo is public (or even hosted on a site where it the content can be provided in a read-access raw style).
-4. Submit a pull request to the Global Plugin List repository.
+3. Make sure the repo is public (or hosted on a site where the content can be provided in a read-access raw style).
 
 ## Step 2: Share Your Plugin File
 
@@ -131,5 +130,5 @@ Welcome to the **Plugin Shell Developer Guide**! This guide will walk you throug
 ## Need Help?
 
 If you have any questions or run into issues, feel free to:
-- Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/PluginShell/issues).
+- Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues/).
 - Ask the community for help.
