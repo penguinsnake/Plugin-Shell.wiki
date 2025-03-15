@@ -160,7 +160,7 @@ def enable(app):
 ## Need Help?
 
 If you have any questions or run into issues, feel free to:
-- Open an issue on the [GitHub Issues Page](https://github.com/your-repo/PluginShell/issues).
+- Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues/).
 - Ask the community for help.
 
 ---
