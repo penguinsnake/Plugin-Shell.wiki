@@ -31,7 +31,7 @@ New to Plugin Shell? Here's how to get started:
 
 Explore the Plugin Shell Wiki for detailed guides and resources:
 
-- **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/)**: Learn how to create, test, and share plugins that are more advanced.
+- **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/wiki/Advanced-Plugin-Development-Guide)**: Learn how to create, test, and share plugins that are more advanced.
 - **[Global Plugin List](https://github.com/Faked2378/global-plugin-list)**: Browse and contribute to the official list of plugins.
 
 ---
