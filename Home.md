@@ -56,7 +56,7 @@ Plugin Shell is a simple application that allows you to extend its functionality
 Check out the **[Plugin Development Guide](https://github.com/penguinsnake/Plugin-Shell/wiki/Advanced-Plugin-Development-Guide)**.
 
 ### Can I suggest a feature or report a bug?
-Yes! Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues).
+Yes! Open an issue on the [GitHub Issues Page](https://github.com/penguinsnake/Plugin-Shell/issues/).
 
 ---
 
