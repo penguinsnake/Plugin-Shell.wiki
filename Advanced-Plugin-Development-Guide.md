@@ -130,6 +130,18 @@ def on_tab(current_tab_name):
 ```
 
 This function is called to all applicable plugins, use if needed.
+Watch out for:
+1. editing/modifying the currently selected tab if not your plugin's tab
+2. try to not have conflicts with other plugins
+
+### When to use:
+This function could be very usefull for different reasons such as:
+1. Changing the theme of plugin shell when specifically on your tab
+##### Useful when you want to apply something like a Christmas or other holiday special to your plugin on your tab.
+2. Dynamic Tab Name Changes
+##### Useful when you want to change the name of a tab when it is selected (e.g., to indicate that the tab is active).
+3. Tab-Specific Functionality
+##### You want to enable or disable specific functionality based on the currently selected tab.
 
 ## Handling Plugin Dependencies
 
