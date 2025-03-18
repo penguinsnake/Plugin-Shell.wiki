@@ -8,9 +8,10 @@ Welcome to the **Advanced Plugin Development Guide** for Plugin Shell! This guid
 1. [Adding a Custom Tab](#adding-a-custom-tab)
 2. [Using Threading for Background Tasks](#using-threading-for-background-tasks)
 3. [Creating Custom Widgets](#creating-custom-widgets)
-4. [Handling Plugin Dependencies](#handling-plugin-dependencies)
-5. [Advanced Error Handling](#advanced-error-handling)
-6. [Best Practices for Advanced Plugins](#best-practices-for-advanced-plugins)
+4. [Handling Tab Changes](#handling-tab-changes)
+5. [Handling Plugin Dependencies](#handling-plugin-dependencies)
+6. [Advanced Error Handling](#advanced-error-handling)
+7. [Best Practices for Advanced Plugins](#best-practices-for-advanced-plugins)
 
 ---
 
@@ -107,6 +108,28 @@ def process_input(text):
 ```
 
 ---
+
+## Handling tab changes
+
+There is a function called (if applicable) to all plugins called `on_tab` which you can add to your plugin to know which "tab" is currently selected. 
+
+### Example: The following code (assuming a tab has been added prior) checks if the currently selected tab is the tab added by the plugin:
+
+```python
+def on_tab(current_tab_name):
+    """Called whenever the user switches tabs."""
+    global tab_index, tab_name
+
+    if tab_index != -1:  # Ensure the tab has been added
+        if current_tab_name == tab_name:
+            # If the current tab is this plugin's tab, change the name to "ON"
+            tab_widget.setTabText(tab_index, "ON")
+        else:
+            # Otherwise, revert the name back to the original
+            tab_widget.setTabText(tab_index, tab_name)
+```
+
+This function is called to all applicable plugins, use if needed.
 
 ## Handling Plugin Dependencies
 
